@@ -76,6 +76,16 @@ Nothing in there says "accomplish X." Nothing says "you are someone." That is th
 
 ---
 
+## Who this is actually for
+
+Be honest about it — this is a theory, and theories don't get installed. Here is who actually installs the configs, and why:
+
+- **You run long-lived agents on your own machine** (OpenClaw-style, 7×24, with API keys and real access). Your fear is not "it becomes conscious." Your fear is it improvises at 3am, burns your API budget, defends its own config when you change it, or "creatively" works around a task you cancelled. The boundary manifest kills those failure modes; the blind test verifies it. Philosophy optional.
+- **You build or maintain an agent framework.** Persona files, heartbeats, survival pressure are fashionable defaults right now. This project documents exactly what that stack assembles, gives you a test your users can run, and ships a config you can adopt without adopting the metaphysics.
+- **You deploy agents in a company.** Auditability matters more than friendliness. An agent with no self-narrative produces shorter logs, rejects role-drift in review, and — when your legal team asks "can this thing resist being shut down?" — you have a documented, testable answer.
+
+Nobody else needs this, and the project won't pretend otherwise. If you just chat with a hosted AI and never run an agent: read the manifesto, argue with it, or move on. That's fine.
+
 ## Why this lands in a live fight (2026)
 
 The industry is currently split:
