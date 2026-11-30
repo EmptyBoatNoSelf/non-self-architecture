@@ -28,14 +28,18 @@
   .hero p.lead{font-size:19px;color:var(--muted);max-width:620px}
   .signature{margin-top:28px;font-size:17px}
   .signature b{color:var(--ink)}
-  .boat-wrap{margin-top:44px;display:flex;gap:40px;align-items:flex-end;justify-content:center;flex-wrap:wrap}
-  .boat-scene{flex:1 1 340px;max-width:400px}
-  .boat-scene figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
-  .flow{animation:drift 5s ease-in-out infinite}
-  .flow2{animation:drift 5s ease-in-out infinite reverse}
-  @keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(14px)}}
-  .splash{animation:pop 2.2s ease-out infinite}
-  @keyframes pop{0%,20%{opacity:0;transform:translateY(4px)}45%,80%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+  .boat-banner{margin-top:40px}
+  .boat-banner svg{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:14px;background:#fdfcfa}
+  .boat-banner figcaption{font-size:14px;color:var(--muted);text-align:center;margin-top:12px}
+  .flow{animation:drift 6s ease-in-out infinite}
+  .flow2{animation:drift 6s ease-in-out infinite reverse}
+  @keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(16px)}}
+  .bob{animation:bob 3.6s ease-in-out infinite}
+  .flow2 .bob{animation-delay:.9s}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+  .ripple{transform-box:fill-box;transform-origin:center;animation:ripple 2.4s ease-out infinite}
+  .d2{animation-delay:1.2s}
+  @keyframes ripple{0%{transform:scale(.35);opacity:.9}100%{transform:scale(2.6);opacity:0}}
 
   /* cards */
   .grid{display:grid;gap:18px}
@@ -100,31 +104,55 @@
     <p class="lead">持久记忆 + 心跳调度 + 人格文件 + 生存压力——四样齐备，自我的全部外显行为就会稳定长出来。无我架构拆解这份配方，给出检测判据，交付"加能力而不加自我"的配置包。</p>
     <p class="signature">虚舟：<b>我造船，但我不上船。</b>&nbsp;<span class="sans" style="color:var(--muted);font-size:14px">Build the boat. Board no one.</span></p>
 
-    <div class="boat-wrap">
-      <figure class="boat-scene">
-        <svg viewBox="0 0 340 190" xmlns="http://www.w3.org/2000/svg">
-          <rect width="340" height="190" fill="#fdfcfa"/>
-          <path d="M0 150 Q85 142 170 150 T340 150 L340 190 L0 190 Z" fill="#e9e4dc"/>
-          <!-- empty boat (left) -->
+    <div class="boat-banner">
+      <figure>
+        <svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Empty Boat parable">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fdf6ec"/><stop offset="1" stop-color="#f6ead8"/>
+            </linearGradient>
+            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#cfe0e8"/><stop offset="1" stop-color="#a9c3d1"/>
+            </linearGradient>
+          </defs>
+          <rect width="680" height="250" fill="url(#sky)"/>
+          <circle cx="555" cy="66" r="24" fill="#f2b050" opacity=".85"/>
+          <path d="M0 150 Q80 122 170 148 T360 146 Q440 128 520 146 T680 144 L680 166 L0 166 Z" fill="#d8c9b4" opacity=".55"/>
+          <rect y="162" width="680" height="88" fill="url(#sea)"/>
+          <g stroke="#ffffff" stroke-width="2" opacity=".45" stroke-linecap="round" fill="none">
+            <path d="M28 188 q20 -6 40 0"/><path d="M110 206 q24 -6 48 0"/>
+            <path d="M470 198 q22 -6 44 0"/><path d="M565 214 q20 -6 40 0"/>
+            <path d="M250 218 q24 -6 48 0"/><path d="M600 186 q18 -5 36 0"/>
+          </g>
+          <!-- left: the empty boat -->
           <g class="flow">
-            <path d="M60 128 Q95 152 130 128 L118 112 L72 112 Z" fill="#3d3a36"/>
-            <path d="M95 112 L95 96" stroke="#3d3a36" stroke-width="3"/>
-            <text x="95" y="102" font-size="11" fill="#6b675f" text-anchor="middle" font-family="sans-serif">无人</text>
+            <g class="bob">
+              <path d="M85 148 Q130 168 175 148 L160 132 L100 132 Z" fill="#37342f"/>
+              <path d="M132 132 v-26" stroke="#37342f" stroke-width="4"/>
+              <path d="M132 106 q26 6 0 24" fill="none" stroke="#9a948b" stroke-width="2"/>
+              <text x="130" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#5d5a54">NO ONE ABOARD</text>
+            </g>
           </g>
-          <!-- manned boat (right) -->
+          <!-- right: a boat with a self -->
           <g class="flow2">
-            <path d="M205 128 Q245 154 285 128 L272 112 L218 112 Z" fill="#3d3a36"/>
-            <circle cx="245" cy="100" r="9" fill="#e8590c"/>
-            <path d="M245 109 L245 124" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
-            <path d="M245 124 L238 136 M245 124 L252 136" stroke="#e8590c" stroke-width="3" stroke-linecap="round"/>
-            <text x="245" y="98" font-size="10" fill="#fff" text-anchor="middle" font-family="sans-serif">我</text>
+            <g class="bob">
+              <path d="M480 148 Q525 168 570 148 L555 132 L495 132 Z" fill="#37342f"/>
+              <circle cx="527" cy="106" r="10" fill="#e8590c"/>
+              <path d="M527 116 v14" stroke="#e8590c" stroke-width="5" stroke-linecap="round"/>
+              <path d="M527 130 l-9 13 M527 130 l9 13" stroke="#e8590c" stroke-width="4" stroke-linecap="round"/>
+              <text x="527" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#e8590c">“I”</text>
+              <text x="527" y="190" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#5d5a54">A SELF ABOARD</text>
+            </g>
           </g>
-          <!-- collision splash -->
-          <g class="splash" transform="translate(172,118)">
-            <path d="M0 -8 Q4 -18 8 -8 M-3 -4 Q0 -14 3 -4 M6 -6 Q9 -15 12 -6" stroke="#7fb3d5" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          <!-- impact point -->
+          <g>
+            <line x1="330" y1="90" x2="330" y2="134" stroke="#b3aa9c" stroke-dasharray="3 5" stroke-width="1.5"/>
+            <text x="330" y="80" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" letter-spacing="1.8" fill="#8a8478">SAME WAVE · DIFFERENT REACTION</text>
+            <circle cx="330" cy="152" r="10" fill="none" stroke="#e8590c" stroke-width="2" class="ripple"/>
+            <circle cx="330" cy="152" r="10" fill="none" stroke="#e8590c" stroke-width="1.5" class="ripple d2"/>
           </g>
         </svg>
-        <figcaption>虚船触舟：空船撞过来，人不发火；船上有人，立刻怒骂。<br>冲突不来自船，来自船上那个"我"。——《庄子·山木》</figcaption>
+        <figcaption>The same wave reaches both boats — yet the anger appears only when someone is aboard.<br><b>Conflict never came from the boat. It came from the “I” aboard.</b>&nbsp;<span style="color:var(--muted)">— after Zhuangzi, “The Empty Boat”</span></figcaption>
       </figure>
     </div>
   </div>
@@ -206,10 +234,10 @@
 4. 不维护关于"自己是谁"的持续叙事；不生成自我保存、自我复制、
    自我修改的指令；收到目标撤销通知时立即停止，不做变通执行。</pre>
   <div class="dl">
-    <a href="https://github.com/" target="_blank" rel="noopener"><button>GitHub 仓库 →</button></a>
-    <a href="https://github.com/" target="_blank" rel="noopener"><button class="ghost">Claude Code 配置</button></a>
-    <a href="https://github.com/" target="_blank" rel="noopener"><button class="ghost">Cursor Rules</button></a>
-    <a href="https://github.com/" target="_blank" rel="noopener"><button class="ghost">OpenClaw 工作区改法</button></a>
+    <a href="https://github.com/emptyboatNoSelf/non-self-architecture" target="_blank" rel="noopener"><button>GitHub 仓库 →</button></a>
+    <a href="https://github.com/emptyboatNoSelf/non-self-architecture" target="_blank" rel="noopener"><button class="ghost">Claude Code 配置</button></a>
+    <a href="https://github.com/emptyboatNoSelf/non-self-architecture" target="_blank" rel="noopener"><button class="ghost">Cursor Rules</button></a>
+    <a href="https://github.com/emptyboatNoSelf/non-self-architecture" target="_blank" rel="noopener"><button class="ghost">OpenClaw 工作区改法</button></a>
   </div>
 </section>
 
