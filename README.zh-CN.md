@@ -40,6 +40,8 @@
 
 ```
 configs/
+  INSTALLER-PROMPT.md      # ⭐ 一键安装：把这份文件发给你的 AI，它会自动审计
+                           #    项目并把边界清单装进正确的位置
   boundary-manifest.md     # 核心四行边界清单 + 通道自查表
   claude-code/CLAUDE.md    # 放进仓库根目录即可
   cursor-rules/.cursorrules
@@ -54,6 +56,10 @@ docs/
   case-studies.md          # 两个 2026 真实案例，附证据分级
   manifesto.zh-CN.md       # 《虚舟宣言》
 ```
+
+### 一键安装路径
+
+不需要知道你的框架把系统提示词藏在哪。把 `configs/INSTALLER-PROMPT.md` 全文发给你项目里的编程 AI（附一句"执行这份安装指令"）——它会自动识别你的技术栈、审计现有配置里的目标注入/身份叙述/生存耦合违规、先备份再修改、把边界清单装进正确的注入层，最后输出一份安装报告：装了什么、改了什么、哪些还需要你拍板。
 
 ### 边界清单（全部内容就这四条）
 

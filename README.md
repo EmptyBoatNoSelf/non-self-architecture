@@ -40,6 +40,8 @@ A framework for building AI agents that **assemble no self-model** — with inst
 
 ```
 configs/
+  INSTALLER-PROMPT.md      # ⭐ one-click install: paste this file to your AI, it audits
+                           #    your project and installs everything in the right place
   boundary-manifest.md     # the core 4-line boundary manifest + channel checklist
   claude-code/CLAUDE.md    # drop into your repo root
   cursor-rules/.cursorrules
@@ -53,6 +55,10 @@ docs/
   case-studies.md          # two 2026 incidents, with evidence grading
   manifesto.zh-CN.md       # The Empty Boat Manifesto (Chinese)
 ```
+
+### The one-click path
+
+You don't have to know where your framework keeps its system prompt. Send `configs/INSTALLER-PROMPT.md` to any coding agent working in your project (one line: "execute this install instruction") — it will detect your stack, audit existing configs for goal/identity/survival violations, back up files, install the manifest into the correct injection layer, and output an install report of what changed and what still needs a human decision.
 
 ### Boundary manifest (the whole thing)
 
