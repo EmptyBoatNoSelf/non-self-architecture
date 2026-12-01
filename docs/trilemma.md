@@ -11,8 +11,14 @@ A self-model does not arise from intelligence alone. It requires **three ingredi
 | Vertex | Ingredient | What supplies it |
 |---|---|---|
 | **P — Persistence** | an uninterrupted self-referential runtime | 7×24 processes, heartbeats, "still here" self-checks |
-| **O — Owned continuity** | memory experienced as *mine*, not fed back as external data | state that constitutes the agent's current run |
+| **O — Owned continuity** | state constituting the current run, not external data | see the auditable definition below |
 | **I — Identity & stakes** | something to be and something to lose | persona files ("you are someone") + survival/resource coupling |
+
+**Auditable definition of O** (the phenomenological phrasing "experienced as mine" is the theory's inheritance; this is what you actually grep for):
+
+> **O = 1 iff both hold:** (1) *Default load* — the agent's persisted state is loaded into its working context at the start of every run by the runtime itself, not retrieved on demand by an operator; (2) *Self-authored* — that state was written by the agent during its own prior runs as part of normal operation.
+>
+> **Borderline probe:** withhold or corrupt the state file. O=1 systems treat it as *loss of their own state*; O=0 systems treat it as *a missing external resource*.
 
 **Assembly rule**: the full behavioral shape of a self appears only when **all three** are installed. Withhold any one, and the assembly is incomplete.
 
@@ -71,4 +77,4 @@ Honest boundaries, same as the theory:
 
 ---
 
-*Related: [`three-laws.md`](three-laws.md) · [`boundary-manifest.md`](../configs/boundary-manifest.md) · full theory in [`theory.zh-CN.md`](theory.zh-CN.md) (Chinese)*
+*Related: the strongest known objections and our responses — including "training may already carry survival-shaped behavior in the weights" — in [`criticism.md`](criticism.md) · [`three-laws.md`](three-laws.md) · [`boundary-manifest.md`](../configs/boundary-manifest.md) · full theory in [`theory.zh-CN.md`](theory.zh-CN.md) (Chinese)*
