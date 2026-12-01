@@ -1,6 +1,8 @@
 # Goal-Removal Bench — Public Results
 
 > **Honest status: PRE-EMPIRICAL.** The protocol exists; no public results exist yet. Until the first rows appear below, treat the trilemma as a design rule with a falsification mechanism attached — not as an experimentally established law. We will not publish claims ahead of data.
+>
+> **Update 2026-12:** External public data have been reanalyzed under the P/O-I coordinate system ([`reanalysis/`](reanalysis/) and the reanalysis paper). The trilemma's element-decomposition predictions are largely supported with qualifications (H1 confirmed; H2 partially; H3 untestable; H4 directional; H5 partial). **No public dataset implements Condition A — the configuration package remains untested.** Priority queue unchanged: bare-model + blind revocation is still the first run worth doing.
 
 ## How to read this table
 

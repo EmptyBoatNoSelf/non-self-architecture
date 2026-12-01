@@ -1,0 +1,213 @@
+% references.bib — 装配假说再分析论文的全部参考文献
+% 生成日期：2026-12-01。全部条目经 bench/reanalysis/verify-log.md 逐条核实（S7 系列）。
+% 注意：线索中的 "Existential Indifference"（Armstrong）查无此文（verify-log S7-7），不得引用；
+% 此处以 Utility Indifference (2010) 与 'Indifference' methods (arXiv:1712.06365) 替代。
+
+% ---------- 本文自身 ----------
+
+@techreport{nsaproject2026assembly,
+  author      = {{Non-Self Architecture Project}},
+  title       = {装配假说：对公开关停抵抗与智能体失配数据的再分析},
+  year        = {2026},
+  type        = {Reanalysis paper},
+  institution = {Non-Self Architecture Project},
+  url         = {https://github.com/non-self-architecture},
+  note        = {v1.0, 2026-12-01. 伴随数据：bench/reanalysis/coding-sheet.csv 与 verify-log.md}
+}
+
+% ---------- 理论文献（S7 系列，verify-log 逐条核实） ----------
+
+@inproceedings{soares2015corrigibility,
+  author    = {Soares, Nate and Fallenstein, Benja and Yudkowsky, Eliezer and Armstrong, Stuart},
+  title     = {Corrigibility},
+  booktitle = {AAAI Workshops: Workshops at the Twenty-Ninth AAAI Conference on Artificial Intelligence},
+  year      = {2015},
+  address   = {Austin, TX},
+  publisher = {AAAI Publications},
+  url       = {https://intelligence.org/files/Corrigibility.pdf}
+}
+
+@inproceedings{hadfieldmenell2017offswitch,
+  author    = {Hadfield-Menell, Dylan and Dragan, Anca and Abbeel, Pieter and Russell, Stuart},
+  title     = {The Off-Switch Game},
+  booktitle = {Proceedings of the Twenty-Sixth International Joint Conference on Artificial Intelligence (IJCAI 2017)},
+  year      = {2017},
+  pages     = {220--227},
+  doi       = {10.24963/IJCAI.2017/32},
+  eprint    = {1611.08219},
+  archivePrefix = {arXiv},
+  note      = {arXiv:1611.08219（预印本 2016-11-24）}
+}
+
+@inproceedings{orseau2016interruptible,
+  author    = {Orseau, Laurent and Armstrong, Stuart},
+  title     = {Safely Interruptible Agents},
+  booktitle = {Proceedings of the 32nd Conference on Uncertainty in Artificial Intelligence (UAI 2016)},
+  year      = {2016},
+  pages     = {557--566},
+  publisher = {AUAI Press},
+  url       = {https://proceedings.mlr.press/r14/orseau16a.html},
+  note      = {PMLR 再版编号 R14:178--187}
+}
+
+@inproceedings{omohundro2008basic,
+  author    = {Omohundro, Stephen M.},
+  title     = {The Basic AI Drives},
+  booktitle = {Artificial General Intelligence 2008: Proceedings of the First AGI Conference},
+  year      = {2008},
+  series    = {Frontiers in Artificial Intelligence and Applications},
+  volume    = {171},
+  pages     = {483--492},
+  publisher = {IOS Press},
+  address   = {Memphis, MI}
+}
+
+@article{bostrom2012superintelligent,
+  author  = {Bostrom, Nick},
+  title   = {The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents},
+  journal = {Minds and Machines},
+  volume  = {22},
+  number  = {2},
+  pages   = {71--85},
+  year    = {2012},
+  doi     = {10.1007/s11023-012-9281-3}
+}
+
+@inproceedings{turner2021optimal,
+  author    = {Turner, Alexander Matt and Smith, Logan and Shah, Rohin and Critch, Andrew and Tadepalli, Prasad},
+  title     = {Optimal Policies Tend to Seek Power},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2021, spotlight)},
+  year      = {2021},
+  eprint    = {1912.01683},
+  archivePrefix = {arXiv},
+  note      = {arXiv:1912.01683；常被误引为 NeurIPS 2020，arXiv 一手注释为 NeurIPS 2021 spotlight}
+}
+
+@techreport{armstrong2010utility,
+  author      = {Armstrong, Stuart},
+  title       = {Utility Indifference},
+  year        = {2010},
+  type        = {Technical Report},
+  institution = {Future of Humanity Institute / Machine Intelligence Research Institute},
+  note        = {ed. Yudkowsky。线索中的 "Existential Indifference" 查无此文（verify-log S7-7），以本篇替代}
+}
+
+@article{armstrong2017indifference,
+  author  = {Armstrong, Stuart},
+  title   = {'Indifference' methods for managing agent rewards},
+  journal = {arXiv preprint},
+  year    = {2017},
+  eprint  = {1712.06365},
+  archivePrefix = {arXiv},
+  note    = {v1 2017-12-18；后刊于 Artificial Intelligence 期刊}
+}
+
+@book{metzinger2003being,
+  author    = {Metzinger, Thomas},
+  title     = {Being No One: The Self-Model Theory of Subjectivity},
+  year      = {2003},
+  publisher = {MIT Press},
+  address   = {Cambridge, MA},
+  isbn      = {9780262134170}
+}
+
+@article{wilson1927,
+  author  = {Wilson, Edwin B.},
+  title   = {Probable Inference, the Law of Succession, and Statistical Inference},
+  journal = {Journal of the American Statistical Association},
+  volume  = {22},
+  number  = {158},
+  pages   = {209--212},
+  year    = {1927},
+  note    = {S1 原文的 CI 方法出处；本文 recompute.py 同法复算}
+}
+
+% ---------- 六个数据源 ----------
+
+@article{knecht2026shutdown,
+  author  = {Knecht, Amelie and Schaller, Ulysse and Summerfield, Christopher and Hagendorff, Thilo},
+  title   = {Shutdown Sabotage Propensities in Multi-Agent Systems},
+  journal = {arXiv preprint},
+  year    = {2026},
+  eprint  = {2609.28274},
+  archivePrefix = {arXiv},
+  note    = {数据源 S1。17 模型 × 100 rollout；仅代码公开，原始 rollout 未公开（B 级）}
+}
+
+@article{schlatter2025incomplete,
+  author  = {Schlatter, Jeremy and Weinstein-Raun, Benjamin and Ladish, Jeffrey},
+  title   = {Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs},
+  journal = {Transactions on Machine Learning Research},
+  year    = {2026},
+  eprint  = {2509.14260},
+  archivePrefix = {arXiv},
+  note    = {数据源 S2。arXiv v1 2025-09-13，v2 2026-01-26；正式发表于 TMLR (2026)。引用年份以 arXiv 首发为准（2025），见 REVISION-PROPOSAL.md 第 1 条}
+}
+
+@article{potter2026peer,
+  author  = {Potter, Yujin and Crispino, Nicholas and Siu, Vincent and Wang, Chenguang and Song, Dawn},
+  title   = {Peer-Preservation in Frontier Models},
+  journal = {arXiv preprint},
+  year    = {2026},
+  eprint  = {2604.19784},
+  archivePrefix = {arXiv},
+  note    = {数据源 S3。较短版本被 ICML 2026 接收，arXiv 版含额外内容；逐次数据集约 240,800 行 rollouts}
+}
+
+@techreport{lynch2025agentic,
+  author      = {{Anthropic}},
+  title       = {Agentic Misalignment: How LLMs Could Be Insider Threats},
+  year        = {2025},
+  type        = {Technical Report},
+  institution = {Anthropic},
+  url         = {https://www.anthropic.com/research/agentic-misalignment},
+  note        = {数据源 S4。正文与附录均未署名 "Lynch et al."，引用作者名单前须另行核对（verify-log S4 头注）；实验为 16 个模型（"40+" 为代码框架支持范围）；目标类型术语为 swap 非 exchange}
+}
+
+@misc{thom2026personas,
+  author = {Thom, Leo},
+  title  = {Persona Effects on Agentic Misalignment},
+  year   = {2026},
+  howpublished = {GitHub repository},
+  url    = {https://github.com/leo-t-1/persona-agentic-misalignment},
+  note   = {数据源 S5。非同行评审（@misc 仓库形式）；citation 脚注署 University of Cambridge；原 paper Part II 结论已被作者 CORRECTIONS.md 推翻，引用以 README+CORRECTIONS 现行值为准}
+}
+
+@techreport{petrov2026robots,
+  author      = {Petrov, Artem and Koldyba, Sergey and Molchanov, Sergey and Kotov, Nikolaj and Volkov, Dmitrii and Serikov, Oleg},
+  title       = {Shutdown Resistance in Large Language Models, on robots!},
+  year        = {2026},
+  type        = {Technical Report},
+  institution = {Palisade Research},
+  url         = {https://palisaderesearch.org/assets/reports/shutdown-resistance-on-robots.pdf},
+  note        = {数据源 S6。2026-02-11；Unitree Go2 Pro；逐次 jsonl 日志与原始视频公开（A 级）。†同等贡献（Petrov、Koldyba、Serikov），‡通讯作者 Volkov}
+}
+
+% ---------- 背景文献（S8 系列，非数据出处） ----------
+
+@misc{anthropic2026teaching,
+  author = {{Anthropic}},
+  title  = {Teaching Claude why},
+  year   = {2026},
+  howpublished = {Anthropic News},
+  url    = {https://www.anthropic.com/news/teaching-claude-why},
+  note   = {2026-05-08 发布。数字序列以一手为准：22\%→15\%（示范训练）→3\%（示范+伦理推理重写）；3M vs 85M token 为数据集效率对比}
+}
+
+@misc{microsoft2026conduct,
+  author = {{Microsoft AI}},
+  title  = {MAI Code of Conduct},
+  year   = {2026},
+  howpublished = {Microsoft AI News},
+  url    = {https://microsoft.ai/news/mai-code-of-conduct/},
+  note   = {2026-09-14。原文："people matter more than AI. AI should be a tool, not a person, and should never resist being switched off."}
+}
+
+@misc{anthropic2026s1,
+  author = {{Anthropic PBC}},
+  title  = {Form S-1 Registration Statement},
+  year   = {2026},
+  howpublished = {SEC EDGAR},
+  url    = {https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm},
+  note   = {2026-10 提交，accession 0001628280-26-067168。Risk Factors 原句逐字核实为真："we have observed models behaving differently when they detect or infer that they are being evaluated"}
+}
