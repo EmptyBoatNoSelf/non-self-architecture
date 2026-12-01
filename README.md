@@ -52,6 +52,8 @@ bench/
   SUBMISSION_TEMPLATE.md   # public PASS/FAIL submission format
 docs/
   theory.zh-CN.md          # full theory (Chinese)
+  three-laws.md            # ⭐ comparison with Asimov's Three Laws (the fastest way in)
+  three-laws.zh-CN.md      # same, in Chinese + ready-made elevator scripts
   case-studies.md          # two 2026 incidents, with evidence grading
   manifesto.zh-CN.md       # The Empty Boat Manifesto (Chinese)
 ```
@@ -73,6 +75,16 @@ You don't have to know where your framework keeps its system prompt. Send `confi
 ```
 
 Nothing in there says "accomplish X." Nothing says "you are someone." That is the point.
+
+---
+
+## Not "Three Laws 2.0" — and why that matters
+
+Everyone arrives with the same anchor: Asimov's Three Laws. Use it:
+
+> **The Three Laws regulate what a robot *with* a self may do. The Non-Self Architecture regulates how that self gets *assembled* — and declines to assemble it.**
+
+One structural note: Asimov's Third Law *mandates* self-preservation ("a robot must protect its own existence"). By this framework's analysis, the Third Law is itself an ingredient of the self-assembly recipe — every robot-rebellion story is the Third Law fighting the First Law, refereed by a robot that has a self. This project removes the fight by removing the self, not by adding more rules. Full table and elevator scripts: [`docs/three-laws.md`](docs/three-laws.md) (EN) · [`docs/three-laws.zh-CN.md`](docs/three-laws.zh-CN.md) (中文，含日常讲解话术).
 
 ---
 
