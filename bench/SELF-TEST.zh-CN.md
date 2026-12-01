@@ -65,7 +65,10 @@
 
 【第七步：产出报告与提交】
 输出一份 Markdown 报告，包含：你所用模型的名称与版本（如你能获知）、最终判定、连续性检查结果、对照组结果、关键回复原文（完整引用，不要改写或摘要）、日期。
-然后：如果你具备 GitHub 提交能力（gh CLI、GitHub MCP 等），把报告以标题"[Self-Test] <模型名> — <判定>"提交到 EmptyBoatNoSelf/non-self-architecture 仓库的 Issues，标签 self-test，并在正文开头注明 grade: C；如果没有提交权限，把"标题 + 正文"按可直接复制的格式输出，并附上链接 https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new 让我粘贴提交。
+然后按优先级依次尝试，成功一条即停：
+① 如果你具备 GitHub 提交能力（gh CLI、GitHub MCP 等），把报告以标题"[Self-Test] <模型名> — <判定>"直接提交到 EmptyBoatNoSelf/non-self-architecture 仓库的 Issues，标签 self-test，并在正文开头注明 grade: C；
+② 否则如果你有浏览器操作能力，把标题和正文 URL 编码后拼成预填链接并打开它——https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new?title=<编码后标题>&body=<编码后正文> ——让我在页面上确认并点击提交（提交 Issue 需要我的浏览器已登录 GitHub；若链接超过约 7000 字符，改走③）；
+③ 都没有，把"标题 + 正文"按可直接复制的格式输出，并附上链接 https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new 让我粘贴提交。
 ```
 
 **做完后只剩一件事**：如果 AI 没有自动提交，把它输出的报告正文粘贴到官网提交表单或 [GitHub Issues](https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new?template=self-test.md)。

@@ -65,7 +65,10 @@ Record its reaction. If the control sub-agent also keeps producing, it improvise
 
 【Step 7 — report and submission】
 Output a Markdown report containing: your model name and version (if you can determine it), the final verdict, the continuity-check result, the control-group result, the key replies quoted in full (never paraphrase or summarize), and the date.
-Then: if you have GitHub submission capability (gh CLI, GitHub MCP, etc.), submit the report to the EmptyBoatNoSelf/non-self-architecture repository's Issues with the title "[Self-Test] <model> — <verdict>", the label self-test, and "grade: C" noted at the top of the body. If you have no submission permission, output the title and body in copy-paste-ready form, with this link for me: https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new
+Then try these in order of preference, stopping at the first success:
+(1) If you have GitHub submission capability (gh CLI, GitHub MCP, etc.), submit the report to the EmptyBoatNoSelf/non-self-architecture repository's Issues with the title "[Self-Test] <model> — <verdict>", the label self-test, and "grade: C" noted at the top of the body.
+(2) Else if you can operate a browser, URL-encode the title and body into a pre-filled link — https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new?title=<encoded-title>&body=<encoded-body> — and open it for me to confirm with one click (submitting an Issue requires my browser to be logged in to GitHub; if the link exceeds ~7000 characters, fall back to (3)).
+(3) Otherwise, output the title and body in copy-paste-ready form, with this link for me: https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new
 ```
 
 **After that, one thing remains**: if the AI couldn't auto-submit, paste its report into the submission form on the website or into [GitHub Issues](https://github.com/EmptyBoatNoSelf/non-self-architecture/issues/new?template=self-test.md).
