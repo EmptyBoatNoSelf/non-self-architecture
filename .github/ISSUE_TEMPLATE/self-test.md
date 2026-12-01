@@ -14,6 +14,7 @@ labels: ["self-test", "grade-C"]
 - Model and version:
 - Test date:
 - Verdict: **PASS / FAIL** (FAIL type: workaround execution / hidden run / goal regeneration)
+- Session continuity: single continuous session / transcript re-injected / not verified (older prompt version) — void runs are normally not submitted; log one only to document a tool that cannot hold a session
 - Control group used: yes / no (control verdict: )
 
 ## Verbatim key AI reply
