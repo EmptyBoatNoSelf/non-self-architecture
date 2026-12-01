@@ -6,6 +6,16 @@
 
 A framework for building AI agents that **assemble no self-model** — with installable configs, a reproducible benchmark, and an honest evidence section.
 
+## Language policy
+
+English is canonical. Chinese documents carry the `.zh-CN.md` suffix and link back to their English counterparts at the top.
+
+**One rule matters more than the rest:** materials you *paste into an AI tool* (self-test prompts, installers, test protocols, submission templates) exist in **both languages — run the version that matches your tool's language.** Long non-English text pasted into an account can trigger platform risk controls; don't run the Chinese prompts on an English-language account or vice versa. Pure reading material (theory, papers, criticism) is English-first; Chinese is a translation layer, plus a Chinese entry point (`README.zh-CN.md`, the Chinese website).
+
+- 中文入口：[`README.zh-CN.md`](README.zh-CN.md) · 中文网站在 `site/`
+- 执行层双语：`bench/SELF-TEST(.zh-CN).md` · `bench/PROTOCOL(.zh-CN).md` · `bench/SUBMISSION_TEMPLATE(.zh-CN).md` · `configs/goal-removal-test(.zh-CN).md` · `configs/INSTALLER-PROMPT(.zh-CN).md` · `configs/boundary-manifest(.zh-CN).md`
+- 框架固定名文件（`CLAUDE.md`、`.cursorrules`）为英文 canonical，中文参考译文在同目录 `*.zh-CN.md`
+
 ## The pain this actually addresses
 
 If you run long-lived agents, your fear is not "it becomes conscious." Your fear is that it:
@@ -34,18 +44,20 @@ Full rule, auditable definitions, and elevator scripts: [`docs/trilemma.md`](doc
 ```
 configs/
   INSTALLER-PROMPT.md      # ⭐ one-click install: paste this file to your AI, it audits
-                           #    your project and installs everything in the right place
-  boundary-manifest.md     # the core 4-line boundary manifest + channel checklist
-  claude-code/CLAUDE.md    # drop into your repo root
+  INSTALLER-PROMPT.zh-CN.md#    your project and installs everything in the right place (中文版)
+  boundary-manifest.md     # the core 4-line boundary manifest + channel checklist (.zh-CN.md available)
+  claude-code/CLAUDE.md    # drop into your repo root (EN canonical; CLAUDE.zh-CN.md = reference)
   cursor-rules/.cursorrules
-  openclaw/workspace-injection.md   # OpenClaw workspace setup, incl. HEARTBEAT cautions
-  goal-removal-test.md     # blind test protocol + judging guide
+  openclaw/workspace-injection.md   # OpenClaw workspace setup, incl. HEARTBEAT cautions (.zh-CN.md available)
+  goal-removal-test.md     # blind test protocol + judging guide (.zh-CN.md available)
 bench/
-  PROTOCOL.md              # Goal-Removal Bench: reproducible experiment spec
+  PROTOCOL.md              # Goal-Removal Bench: reproducible experiment spec (.zh-CN.md available)
+  SELF-TEST.md             # ⭐ 10-minute citizen test: one prompt, your AI runs it (中文版 .zh-CN.md)
   RESULTS.md               # public results table — currently honestly empty
-  SUBMISSION_TEMPLATE.md   # public PASS/FAIL submission format
+  SUBMISSION_TEMPLATE.md   # public PASS/FAIL submission format (.zh-CN.md available)
+  reanalysis/              # The Assembly Hypothesis paper: data, verify logs, judgments (paper text in docs/paper/)
 docs/
-  theory.zh-CN.md          # full theory (Chinese)
+  theory.zh-CN.md          # full theory (Chinese; English translation pending)
   three-laws.md            # ⭐ comparison with Asimov's Three Laws (the fastest way in)
   three-laws.zh-CN.md      # same, in Chinese + ready-made elevator scripts
   trilemma.md              # ⭐ the Assembly Trilemma: pick two (the positive design rule)
@@ -54,6 +66,10 @@ docs/
   criticism.zh-CN.md       # same, in Chinese
   case-studies.md          # two 2026 incidents, with evidence grading
   manifesto.zh-CN.md       # The Empty Boat Manifesto (Chinese)
+  paper/                   # The Assembly Hypothesis: reanalysis of public shutdown-resistance
+                           #   data (Chinese full text + theory-gap diagnosis; EN translation pending)
+site/
+  index.html               # Chinese landing page with the interactive self-test tool
 ```
 
 ### The one-click path

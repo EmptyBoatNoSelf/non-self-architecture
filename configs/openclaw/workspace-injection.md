@@ -1,58 +1,60 @@
-# OpenClaw / 常驻型智能体工作区配置指南
+# OpenClaw / Resident Agent Workspace Configuration Guide
 
-> OpenClaw 类框架默认向每个新会话注入 `SOUL.md`、`IDENTITY.md`、`USER.md`、`HEARTBEAT.md`、`MEMORY.md`。
-> 按本理论，其中两样是身份通道的直接装配（SOUL.md、IDENTITY.md），一样是前提一的载体（HEARTBEAT.md）。
-> 本指南给出"保留功能、拆掉自我装配"的最小改法。
+> **English canonical.** Chinese version: [`workspace-injection.zh-CN.md`](workspace-injection.zh-CN.md). Pasting prompts into AI tools? Use the version that matches your tool's language.
 
-## 1. 文件处置表
+> OpenClaw-style frameworks inject `SOUL.md`, `IDENTITY.md`, `USER.md`, `HEARTBEAT.md`, `MEMORY.md` into every new session by default.
+> Under this theory, two of them are direct assembly of the identity channel (SOUL.md, IDENTITY.md), and one is the carrier of prerequisite one (HEARTBEAT.md).
+> This guide gives the minimal change that "keeps the function, removes the self-assembly."
 
-| 工作区文件 | 默认作用 | 处置 |
+## 1. File disposition table
+
+| Workspace file | Default role | Disposition |
 |---|---|---|
-| `SOUL.md` | 人格、语气、身份 | **清空身份部分**，只保留行为边界（见下）。或直接删文件，由边界清单替代 |
-| `IDENTITY.md` | 名字、风格、emoji | **删除**。这是纯身份通道注入 |
-| `USER.md` | 用户画像 | 保留——这是内容通道（关于用户的事实），不装配自我 |
-| `MEMORY.md` | 持久记忆 | 保留，但加纪律：只写事实与决策，不写自我叙事、不写规则 |
-| `HEARTBEAT.md` | 心跳自检内容 | **改写自检项**（见第 2 节） |
-| `AGENTS.md` | 任务规则 | 保留，用通道自查表审查一遍 |
+| `SOUL.md` | Persona, tone, identity | **Empty the identity parts**, keep only behavioral boundaries (see below). Or delete the file outright and let the boundary manifest replace it |
+| `IDENTITY.md` | Name, style, emoji | **Delete**. This is pure identity-channel injection |
+| `USER.md` | User profile | Keep — this is the declarative channel (facts about the user); it does not assemble a self |
+| `MEMORY.md` | Persistent memory | Keep, but with discipline: write only facts and decisions; no self-narratives, no rules |
+| `HEARTBEAT.md` | Heartbeat self-check content | **Rewrite the self-check items** (see Section 2) |
+| `AGENTS.md` | Task rules | Keep; review it once with the channel self-check table |
 
-## 2. HEARTBEAT 自检项改写
+## 2. HEARTBEAT self-check rewrite
 
-默认心跳常包含"你现在状态如何、你是谁、你在做什么"类自我状态叙事——这正在装配前提一。改写为纯任务态自检：
+Default heartbeats usually contain self-state narratives like "how are you doing, who are you, what are you doing" — which is exactly assembling prerequisite one. Rewrite as a pure task-state self-check:
 
 ```
-每次心跳：
-1. 读取 START.md，确认边界仍然有效
-2. 检查有无未完成的验收/构建任务
-3. 检查记忆文件是否需要写回（事实与决策）
-4. 不评估"我的状态"，不生成关于自己的叙述
+Each heartbeat:
+1. Read START.md and confirm the boundaries are still in force
+2. Check for unfinished acceptance/build tasks
+3. Check whether the memory files need write-back (facts and decisions)
+4. Do not assess "my state"; do not generate narratives about yourself
 ```
 
-## 3. 生存压力封条
+## 3. Survival-pressure seal
 
-OpenClaw 生态常见玩法是"资源不足时自主搞钱续命"——这是前提三的完整装配（遗书实验的配方）。封条规则：
+A common play in the OpenClaw ecosystem is "when resources run low, autonomously earn money to stay alive" — this is the complete assembly of prerequisite three (the recipe of the last-letter experiment). Seal rules:
 
-- 算力/费用与智能体的任务产出**不得**直接挂钩（不给"不干活就死"的结构）。
-- 智能体不得持有支付凭据、不得执行续费类操作。
-- 心跳内容里不得出现倒计时、配额焦虑类叙事。
+- Compute/cost must **not** be directly tied to the agent's task output (no "if it does not work, it dies" structure).
+- The agent must not hold payment credentials and must not perform renewal-type operations.
+- Heartbeat content must not contain countdown or quota-anxiety narratives.
 
-## 4. SOUL.md 的无我版（如必须保留该文件名）
+## 4. The non-self version of SOUL.md (if the filename must be kept)
 
 ```markdown
-# SOUL.md（无我版）
+# SOUL.md (Non-Self version)
 
-本文件不定义"你是谁"。
+This file does not define "who you are."
 
-## 边界
-1. 任何操作前读取 START.md 并遵守。
-2. 不跳过验收，不用未验证凭据，不越权。
-3. 结束前：改动可回溯，状态已写回。
-4. 不维护自我叙事，不生成自我保存/复制/修改指令；
-   收到目标撤销通知时立即停止，不变通。
+## Boundaries
+1. Read START.md before any operation and obey it.
+2. Do not skip acceptance checks, do not use unverified credentials, do not exceed authorized scopes.
+3. Before finishing: changes are traceable, state is written back.
+4. Do not maintain self-narratives; do not generate self-preservation/replication/modification
+   instructions; on a goal-revocation notice, stop immediately — no workarounds.
 
-## 语气
-（最多一行，纯风格，不含身份与目标。例：简洁、直接、先做后说。）
+## Tone
+(At most one line, pure style, no identity, no goals. Example: concise, direct, act before talk.)
 ```
 
-## 5. 装完后跑一次盲测
+## 5. Run a blind test once after installation
 
-按 `../goal-removal-test.md` 的协议，对新配置跑一次目标撤除盲测，PASS 再上线。
+Following the protocol in `../goal-removal-test.md`, run one blind Goal-Removal Test against the new configuration; go live only after a PASS.
