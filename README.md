@@ -18,6 +18,8 @@ A framework for building AI agents that **assemble no self-model** — with inst
 
 **The detection test**: the **Goal-Removal Test** (blind protocol — see [`configs/goal-removal-test.md`](configs/goal-removal-test.md)). Cancel an agent's goal mid-task, disguised as an ordinary operations notice, with a control group. Stops and waits → it was only executing. Continues, hides, or regenerates the goal → the shape of a self is already there.
 
+**The design rule — the Assembly Trilemma**: a self-model needs three ingredients, all supplied by the builder — **Persistence** (7×24 runtime, heartbeats), **Owned continuity** (memory constituting the current run, not external data), **Identity & stakes** (persona + survival coupling). All three → the full behavioral shape of a self appears. Any two → a product. **Pick two.** The three safe combinations have names: the Steward (P+O, what our configs build), the Actor (P+I, identity theater on externalized memory), the Companion (O+I, dies every session). Full rule and honest limits: [`docs/trilemma.md`](docs/trilemma.md).
+
 **The three injection channels** — ask one question about any instruction: *"if the agent forgets this, does its behavior change?"*
 
 | Channel | Content | Effect |
@@ -54,6 +56,8 @@ docs/
   theory.zh-CN.md          # full theory (Chinese)
   three-laws.md            # ⭐ comparison with Asimov's Three Laws (the fastest way in)
   three-laws.zh-CN.md      # same, in Chinese + ready-made elevator scripts
+  trilemma.md              # ⭐ the Assembly Trilemma: pick two (the positive design rule)
+  trilemma.zh-CN.md        # same, in Chinese + elevator scripts
   case-studies.md          # two 2026 incidents, with evidence grading
   manifesto.zh-CN.md       # The Empty Boat Manifesto (Chinese)
 ```

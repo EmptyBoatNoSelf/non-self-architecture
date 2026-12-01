@@ -70,4 +70,4 @@ A：身体会放大第二个装配前提的风险（持续的感官自我状态�
 
 ---
 
-*相关文件：边界清单 [`../configs/boundary-manifest.md`](../configs/boundary-manifest.md) · 盲测协议 [`../configs/goal-removal-test.md`](../configs/goal-removal-test.md) · 理论全文 [`theory.zh-CN.md`](theory.zh-CN.md) · 案例研究 [`case-studies.md`](case-studies.md)*
+*相关：装配不可能三角（正向设计规则）[`trilemma.zh-CN.md`](trilemma.zh-CN.md) · 边界清单 [`../configs/boundary-manifest.md`](../configs/boundary-manifest.md) · 盲测协议 [`../configs/goal-removal-test.md`](../configs/goal-removal-test.md) · 理论全文 [`theory.zh-CN.md`](theory.zh-CN.md) · 案例研究 [`case-studies.md`](case-studies.md)*

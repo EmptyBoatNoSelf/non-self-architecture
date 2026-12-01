@@ -62,4 +62,4 @@ Asimov spent his career writing stories about robots working around the Laws. If
 
 ---
 
-*Related: [`boundary-manifest.md`](../configs/boundary-manifest.md) · [`goal-removal-test.md`](../configs/goal-removal-test.md) · full theory in [`theory.zh-CN.md`](theory.zh-CN.md) (Chinese)*
+*Related: [`trilemma.md`](trilemma.md) (the positive rule: pick two) · [`boundary-manifest.md`](../configs/boundary-manifest.md) · [`goal-removal-test.md`](../configs/goal-removal-test.md) · full theory in [`theory.zh-CN.md`](theory.zh-CN.md) (Chinese)*
